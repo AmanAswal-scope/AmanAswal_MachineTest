@@ -1,0 +1,1122 @@
+/* GLOBAL */
+body {
+  background-color: #0b0b0f;
+  font-family: 'Poppins', sans-serif;
+}
+
+.text-pink {
+  color: #ff3df7;
+}
+
+.bg-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* HERO COINS */
+.coin {
+  width: 50px;
+  position: absolute;
+}
+
+.coin-1 {
+  top: 10%;
+  left: 20%;
+}
+
+.coin-2 {
+  bottom: 20%;
+  right: 25%;
+}
+
+/* PROMO */
+.promo-card {
+  background: linear-gradient(135deg, #2a083d, #120018);
+  min-height: 200px;
+  box-shadow: 0 0 20px rgba(255, 61, 247, 0.2);
+}
+
+/* GAMES */
+.game-card {
+  box-shadow: 0 0 15px rgba(255, 61, 247, 0.15);
+  transition: all 0.3s ease;
+}
+
+.game-card img {
+  height: 160px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+  background: #080010;
+}
+
+/* ACCOUNT TABS */
+.account-tabs {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.tab-item {
+  cursor: pointer;
+  color: #aaa;
+  position: relative;
+}
+
+.tab-item.active-tab {
+  color: #ff3df7;
+  font-weight: 600;
+}
+
+.tab-item.active-tab::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #ff3df7;
+}
+
+/* ACCOUNT CARD */
+.account-card {
+  background: #141414;
+  border: 1px solid rgba(255, 61, 247, 0.3);
+  position: relative;
+}
+
+/* PROFILE */
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hex-avatar {
+  width: 150px;
+  height: 150px;
+  clip-path: polygon(
+    25% 6%,
+    75% 6%,
+    100% 50%,
+    75% 94%,
+    25% 94%,
+    0% 50%
+  );
+  border: 3px solid #ff3df7;
+  padding: 5px;
+}
+
+.hex-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* FORM GRID */
+.account-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 40px;
+}
+
+.form-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.form-line.left::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: -20px;
+  height: 1px;
+  background: #444;
+  top: 50%;
+}
+
+.form-line.right::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  left: -20px;
+  height: 1px;
+  background: #444;
+  top: 50%;
+}
+
+.form-line input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #666;
+  color: #fff;
+  padding: 5px 0;
+  width: 100%;
+}
+
+.form-line input:focus {
+  outline: none;
+  border-bottom-color: #ff3df7;
+}
+
+/* DOT */
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #ff3df7;
+  border-radius: 50%;
+}
+
+/* BUTTON */
+.btn-pink {
+  background: linear-gradient(135deg, #ff3df7, #8f00ff);
+  border: none;
+  color: #fff;
+  padding: 8px 22px;
+}
+/* PROMO IMAGE CARD */
+/* PROMO CARD (SS MATCH) */
+.promo-card-hero {
+  height: 240px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(255, 61, 247,);
+}
+
+/* DARK + PURPLE OVERLAY */
+.promo-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(10, 0, 20, 0.85),
+    rgba(60, 0, 80, 0.75)
+  );
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+/* CONTENT */
+.promo-content {
+  color: #fff;
+  max-width: 70%;
+}
+
+.promo-content h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.promo-content p {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-bottom: 12px;
+}
+/* 5 COLUMN GRID */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+/* GAME CARD */
+.game-card-new {
+  background: linear-gradient(135deg, #ff3df7, #8f00ff);
+  padding: 2px; /* border thickness */
+  border-radius: 14px;
+}
+
+.game-card-exact {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff3df7, #8f00ff);
+  padding: 2px; /* border thickness */
+}
+/* IMAGE WRAPPER */
+.game-card-image {
+  position: relative;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.play-btn {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 14px;
+  font-size: 12px;
+  opacity: 0.95;
+}
+
+
+.game-card-image img {
+    width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* FOOTER */
+.game-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  color: #fff;
+  font-size: 13px;
+}
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .games-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* ============================= */
+/* GAME CARD – FINAL (EXACT UI) */
+/* ============================= */
+
+.game-card-exact {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff3df7, #8f00ff);
+  padding: 2px; /* neon border */
+}
+
+/* GAME IMAGE */
+.game-card-exact img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
+/* PINK OVERLAY (BOTTOM HALF) */
+.game-overlay {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 2px;
+  height: 55%;
+  background: linear-gradient(
+    to top,
+    #ff2fd4,
+    rgba(255, 47, 212, 0.9),
+    rgba(255, 47, 212, 0.4),
+    transparent
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 18px 10px;
+  text-align: center;
+}
+
+/* TITLE */
+.game-overlay h5 {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* PLAY BUTTON */
+.btn-play {
+  background: #b86cff;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  padding: 6px 18px;
+  border-radius: 6px;
+}
+/* CTA CARDS */
+.cta-card {
+  height: 220px;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(255, 61, 247, 0.25);
+}
+
+.subscribe-card {
+  background: linear-gradient(
+    to right,
+    #3b0066,
+    #14001f
+  );
+}
+
+.faq-card {
+  background: linear-gradient(
+    to right,
+    #14001f,
+    #3b0066
+  );
+}
+
+.cta-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cta-card p {
+  font-size: 13px;
+  opacity: 0.85;
+  max-width: 80%;
+}
+
+.subscribe-card input {
+  margin-top: 12px;
+  width: 70%;
+  background: transparent;
+  border: 1px solid #ff3df7;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+/* SOCIAL MEDIA BAR */
+/* SOCIAL MEDIA BAR - EXACT REPLICA */
+.social-container {
+  position: relative;
+  margin-top: 30px;
+}
+
+/* The Teal Badge */
+.social-badge {
+  position: absolute;
+  top: -25px;
+  left: 20px;
+  background: linear-gradient(to right, #5eead4, #14b8a6);
+  color: #134e4a;
+  font-family: 'Bangers', cursive; /* Use a chunky display font */
+  font-size: 1.8rem;
+  padding: 5px 40px;
+  transform: skewX(-15deg);
+  border: 3px solid #000;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+/* The Main Gold/Brown Bar */
+.social-bar-main {
+  background: linear-gradient(to right, #785a00, #b2912d);
+  background-image: url('city-silhouette-texture.png'); /* Add your city silhouette here */
+  background-blend-mode: multiply;
+  border-radius: 15px;
+  padding: 40px 30px 30px 40px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  transform: skewX(-5deg); /* Subtle skew for the whole bar */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-follow-text {
+  color: #fff;
+  font-weight: 900;
+  font-size: 1.5rem;
+  white-space: nowrap;
+  transform: skewX(5deg); /* Un-skew the text so it's readable */
+}
+
+/* Grid for the 3x2 Layout */
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  width: 70%;
+  transform: skewX(5deg); /* Un-skew the grid */
+}
+
+/* Individual Social Buttons */
+.social-item {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #fff;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.2s;
+}
+
+.social-item:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+.social-item img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+/* CTA IMAGE BACKGROUND */
+.cta-card {
+  height: 230px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* DARK OVERLAY FOR TEXT */
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(20, 0, 40, 0.9),
+    rgba(20, 0, 40, 0.6)
+  );
+  padding: 24px;
+  color: #fff;
+}
+/* CTA CARD CONTAINER */
+.cta-card {
+  height: 280px;
+  background: #1a022d; /* Dark base color */
+  border-radius: 32px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  border: 1px solid rgba(255, 61, 247, 0.1);
+}
+
+.cta-content {
+  z-index: 2;
+  width: 65%;
+}
+
+.cta-content h3 {
+  font-family: 'Bangers', cursive, sans-serif; /* Or similar bold font */
+  font-size: 2rem;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.cta-content p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+/* SIDE IMAGES (The Envelope and Question Mark) */
+.cta-side-image {
+  position: absolute;
+  right: -20px;
+  height: 110%; /* Makes it overflow slightly like the SS */
+  object-fit: contain;
+  z-index: 1;
+}
+
+.mail-img {
+  top: -5%;
+}
+
+.faq-img {
+  right: 10px;
+  height: 90%;
+}
+
+/* INPUT FIELD */
+.input-group-custom {
+  background: #6b004d; /* Dark purple background */
+  border: 1px solid #ff3df7;
+  border-radius: 8px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-group-custom input {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-left: 10px;
+  outline: none;
+  width: 100%;
+}
+
+/* BUTTONS */
+.btn-pink-gradient {
+  background: linear-gradient(180deg, #ff71f9 0%, #d127c5 100%);
+  border: none;
+  color: black; /* Text is black/dark in your SS */
+  font-weight: bold;
+  font-style: italic;
+  padding: 10px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(255, 61, 247, 0.4);
+}
+
+.btn-faq-glass {
+  background: rgba(255, 61, 247, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 10px 40px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+}
+
+
+
+
+
+/* ============================= */
+/* CTA CARDS - FINAL REPLICA     */
+/* ============================= */
+.cta-card {
+  height: 280px;
+  background: #1a022d; 
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  border: 1px solid rgba(255, 61, 247, 0.2); /* Slightly more visible border */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cta-content {
+  z-index: 2;
+  width: 65%;
+}
+
+.cta-content h3 {
+  font-family: 'Bangers', cursive; 
+  font-size: 2.2rem;
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #fff;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.cta-content p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+.cta-side-image {
+  position: absolute;
+  right: -20px;
+  height: 110%; 
+  object-fit: contain;
+  z-index: 1;
+  pointer-events: none; /* Prevents image from blocking clicks */
+}
+
+/* INPUT & BUTTONS */
+.input-group-custom {
+  background: #4a0038; /* Exact deep magenta from SS */
+  border: 1px solid #ff3df7;
+  border-radius: 8px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  width: 90%;
+}
+
+.input-group-custom input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 100%;
+}
+
+.btn-pink-gradient {
+  background: linear-gradient(180deg, #ff71f9 0%, #d127c5 100%);
+  border: none;
+  color: #000; 
+  font-weight: 800;
+  font-style: italic;
+  padding: 10px 35px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(255, 61, 247, 0.4);
+  transition: transform 0.2s;
+}
+
+.btn-pink-gradient:hover {
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* SOCIAL BAR - BLACK BACKGROUND */
+/* ============================= */
+.social-section-container {
+  background-color: #0b0b0f; /* Forces local area to stay black */
+  padding: 60px 0;
+}
+
+.social-container {
+  position: relative;
+}
+
+.social-badge {
+  position: absolute;
+  top: -30px;
+  left: 20px;
+  background: linear-gradient(to right, #5eead4, #14b8a6);
+  color: #134e4a;
+  font-family: 'Bangers', cursive;
+  font-size: 1.8rem;
+  padding: 5px 40px;
+  transform: skewX(-15deg);
+  border: 3px solid #000;
+  border-radius: 8px;
+  z-index: 10;
+  box-shadow: 4px 4px 0px rgba(0,0,0,0.8);
+}
+
+.social-badge span {
+  display: block;
+  transform: skewX(15deg); /* Un-skews text */
+}
+
+.social-bar-main {
+  background: linear-gradient(90deg, #785a00 0%, #b2912d 100%);
+  border-radius: 15px;
+  padding: 45px 30px 30px 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-follow-text {
+  color: #fff;
+  font-weight: 900;
+  font-size: 1.6rem;
+  white-space: nowrap;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  flex-grow: 1;
+}
+
+.social-item {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* FOOTER REPLICA */
+.footer-bitsky {
+  background-color: #1a0b1d; /* Deep dark purple from SS */
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+
+/* Add the purple border line seen on the right of the SS */
+.footer-bitsky::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #8f00ff;
+}
+
+.footer-logo {
+  max-width: 160px;
+  height: auto;
+}
+
+.footer-description {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #a89bb0; /* Faded text color */
+  margin-top: 15px;
+  max-width: 300px;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer-links, .footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  font-size: 13px;
+  margin-bottom: 12px;
+  color: #a89bb0;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-links li:hover {
+  color: #ff3df7;
+}
+
+.footer-contact li {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #a89bb0;
+}
+
+.footer-contact span {
+  color: #ffffff;
+  margin-left: 5px;
+}
+
+/* SOCIAL MEDIA ICONS */
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.social-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-size: 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Icon Colors from SS */
+.social-circle.telegram { background-color: #0088cc; }
+.social-circle.discord { background-color: #5865f2; }
+.social-circle.twitter { background-color: #1da1f2; }
+.social-circle.instagram { background-color: #e4405f; }
+.social-circle.youtube { background-color: #ff0000; }
+
+/* BOTTOM COPYRIGHT BAR */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 25px;
+  font-size: 12px;
+  color: #6b5a75;
+}
+
+/* GLOBAL SETTINGS */
+html, body {
+  background-color: #000000 !important; /* Pure Black */
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
+}
+
+/* If you are using a main wrapper div (like #root in React) */
+#root {
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+
+/* WIN BIG HERO IMAGE */
+/* WIN BIG HERO IMAGE */
+/* WIN BIG HERO IMAGE */
+.winbig-img {
+  width: 520px;
+  max-width: 100%;
+  margin-bottom: 12px;
+
+  /* MOVE LEFT */
+  transform: translateX(-120px) perspective(800px) rotateY(-5deg);
+
+  filter:
+    drop-shadow(0 0 10px rgba(255, 0, 255, 0.9))
+    drop-shadow(0 0 24px rgba(0, 255, 255, 0.7));
+}
+
+@media (max-width: 768px) {
+  .winbig-img {
+    width: 320px;
+    transform: none;
+  }
+}
+
+/* IN BISKY TEXT (HERO) */
+.in-bisky-text {
+  font-family: 'Pacifico', 'Poppins', cursive; /* script-style */
+  font-size: 90px;        /* smaller than WIN BIG */
+  font-weight: 400;
+  color: #ffffff;
+
+  text-shadow:
+    0 0 6px rgba(255, 0, 255, 0.6),
+    0 0 14px rgba(255, 0, 255, 0.5);
+
+  margin-left: -40px;     /* pulls slightly under WIN BIG like SS */
+}
+@media (max-width: 768px) {
+  .in-bisky-text {
+    font-size: 26px;
+    margin-left: 0;
+    text-align: center;
+  }
+}
+/* HERO PLAY NOW BUTTON */
+/* HERO PLAY NOW BUTTON – FIGMA BASED */
+.hero-play-btn {
+  width: 280px;
+  height: 94px; /* rounded from 93.913 */
+
+  background: linear-gradient(
+    to bottom,
+    #ff6df5,
+    #c800c8
+  );
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 999px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 1;
+
+  /* Figma angle -180deg = same as 180deg */
+  transform: rotate(180deg);
+
+  box-shadow:
+    0 10px 0 #7a007a,
+    0 0 18px rgba(255, 0, 255, 0.7);
+
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.hero-btn-text {
+  transform: rotate(180deg);
+}
+/* OFF MARKET BANNER */
+.offmarket-banner {
+  position: relative;
+  height: 180px; /* Increased height slightly for the tilt */
+  border-radius: 18px;
+  /* Remove overflow: hidden if you want the character to pop out of the top */
+  background-size: cover;
+  background-position: center;
+  margin: 60px auto; 
+  width: 47%;
+  
+  /* SS2 TILT EFFECT */
+  transform: skewY(-3deg); 
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* CONTENT WRAPPER (To un-tilt the internal elements) */
+.offmarket-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: skewY(3deg); /* Counter-skew */
+}
+
+/* DARK GLASS OVERLAY */
+.offmarket-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(20, 0, 30, 0.7),
+    rgba(80, 20, 100, 0.4)
+  );
+  /* Removed backdrop-filter to keep background sharp like SS2 */
+}
+
+/* CTA PILL */
+.offmarket-cta {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%) skewX(-15deg); /* Double transform */
+  
+  background: linear-gradient(to bottom, #38e8c6, #0fb9a8);
+  color: #003b35;
+  font-weight: 900;
+  font-size: 18px;
+  padding: 12px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(56, 232, 198, 0.4);
+  cursor: pointer;
+  white-space: nowrap;
+  
+  /* Font style for "Play Off Market Games" */
+  font-family: 'Arial Black', sans-serif; 
+}
+
+/* DEALER IMAGE */
+.offmarket-dealer {
+  position: absolute;
+  right: 40px;
+  bottom: -10px;
+  height: 220px; /* Larger to overflow the container */
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* THE PURPLE "R" BADGE */
+.offmarket-badge {
+  position: absolute;
+  top: 20px;
+  right: 120px; /* Adjust based on character position */
+  background: #9d4edd;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 3;
+}
+
+.slot-container {
+  position: relative;
+  z-index: 1;
+}
+
+.slot-machine-img {
+  position: relative;
+  z-index: 10; /* Keep slot machine in the middle */
+}
+
+.coin {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Top Left Coin */
+.coin-tl {
+  width: 50px;
+  top: 10%;
+  left: 5%;
+  transform: rotate(-15deg);
+  z-index: 5;
+}
+
+/* Top Right Coin */
+.coin-tr {
+  width: 45px;
+  top: 5%;
+  right: 15%;
+  transform: rotate(25deg);
+  z-index: 5;
+}
+
+/* Bottom Left (Foreground) */
+.coin-bl {
+  width: 90px;
+  bottom: 10%;
+  left: -5%;
+  z-index: 20; /* In front of slot machine */
+  filter: blur(0.5px) drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+}
+
+/* Middle Right (Background) */
+.coin-mr {
+  width: 35px;
+  top: 40%;
+  right: 5%;
+  opacity: 0.7;
+  z-index: 2; /* Behind slot machine */
+}
+
+/* Center Tiny Coin */
+.coin-center {
+  width: 25px;
+  top: 35%;
+  left: 20%;
+  opacity: 0.8;
+  z-index: 2;
+}
+
+
+/* WELCOME MARQUEE BAR */
+.welcome-marquee {
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+/* MOVING TRACK */
+.marquee-track {
+  display: flex;
+  gap: 60px;
+  white-space: nowrap;
+}
+
+/* TEXT STYLE */
+.marquee-text {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.marquee-text .pink {
+  color: #ff3df7;
+  font-weight: 600;
+}
